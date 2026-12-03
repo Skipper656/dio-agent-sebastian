@@ -4,6 +4,12 @@
 
 Este projeto documenta uma adaptação independente da experiência DIO Agent para Android, utilizando Termux como ambiente de desenvolvimento, sem exigir um computador.
 
+O ambiente de execução e a interface funcionam localmente no celular. A conexão com o modelo de inteligência artificial é feita pela internet, por meio da MandAPI.
+
+## Comece por aqui
+
+Consulte o [guia de instalação no Android](docs/instalacao-termux.md) para preparar o ambiente pelo Termux.
+
 ## Por que este projeto existe?
 
 Nem todas as pessoas têm acesso a um computador para estudar programação e inteligência artificial.
@@ -16,8 +22,7 @@ Nosso objetivo é compartilhar um caminho reproduzível para outras pessoas que 
 
 - Preparar um ambiente de desenvolvimento no Android com Termux.
 - Instalar e executar o OpenCode.
-- Configurar a integração com a MandAPI.
-- Conectar o modelo DeepSeek.
+- Conectar o OpenCode à MandAPI e utilizar o modelo DeepSeek.
 - Configurar uma persona e utilizar skills.
 - Executar o servidor local do OpenCode.
 - Acessar a interface do agente pelo navegador do celular.
