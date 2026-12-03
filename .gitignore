@@ -1,0 +1,11 @@
+# Credenciais e configurações locais
+.env
+*.env
+*.local
+opencode.json
+opencode.jsonc
+
+# Dependências e arquivos temporários
+node_modules/
+*.log
+.tmp/
