@@ -16,11 +16,11 @@ Fornece um ambiente Linux no Android, permitindo instalar ferramentas de desenvo
 
 ### 3. OpenCode
 
-É o ambiente responsável por executar o agente, interpretar instruções e utilizar modelos de inteligência artificial.
+É o ambiente responsável por executar o agente no Termux, interpretar instruções, gerenciar o contexto de trabalho e se comunicar com o provedor do modelo de inteligência artificial.
 
 ### 4. MandAPI
 
-Atua como provedor de acesso ao modelo, recebendo as solicitações do OpenCode.
+Atua como provedor de acesso à inteligência artificial, intermediando a comunicação entre o OpenCode e o modelo DeepSeek.
 
 ### 5. DeepSeek
 
