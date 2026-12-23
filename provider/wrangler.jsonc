@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sebastian-ai-provider",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-23",
+  "workers_dev": true,
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "DEFAULT_MODEL": "@cf/zai-org/glm-4.7-flash",
+    "DAILY_NEURON_SOFT_LIMIT": "8000",
+    "DAILY_NEURON_HARD_LIMIT": "9000"
+  }
+}
