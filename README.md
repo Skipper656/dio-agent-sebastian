@@ -10,6 +10,12 @@ O ambiente de execução e a interface funcionam localmente no celular. A conex�
 
 Consulte o [guia de instalação no Android](docs/instalacao-termux.md) para preparar o ambiente pelo Termux.
 
+## Próxima evolução: provedor próprio
+
+Estamos planejando o **SEBASTIAN AI PROVIDER**: uma API própria, inicialmente baseada no Cloudflare Workers AI, com memória persistente multiagente e otimização de consumo. O plano ainda é uma especificação de arquitetura; não representa funcionalidades já implantadas.
+
+Consulte o [Plano Mestre do Sebastian AI Provider](docs/SEBASTIAN_AI_PROVIDER_MASTER_PLAN.md) para ver a arquitetura, os modelos candidatos, os limites gratuitos, a estratégia de memória, as otimizações de Neurons e as fases de implementação.
+
 ## Por que este projeto existe?
 
 Nem todas as pessoas têm acesso a um computador para estudar programação e inteligência artificial.
@@ -39,7 +45,7 @@ Nosso objetivo é compartilhar um caminho reproduzível para outras pessoas que 
 
 ## Estrutura do projeto
 
-- `docs/`: documentação e tutoriais.
+- `docs/`: documentação, tutoriais e planos técnicos.
 - `config/`: exemplos de configuração sem credenciais.
 - `agent/`: identidade e documentação do agente Sebastian.
 
